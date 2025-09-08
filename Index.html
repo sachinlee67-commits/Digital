@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sachin | Resume Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f2f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #1a1a2e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin-bottom: 10px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 5px;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+    nav {
+      background: #16213e;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #e94560;
+    }
+    .container {
+      width: 85%;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1a1a2e;
+      margin-bottom: 10px;
+      border-bottom: 3px solid #e94560;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+    .skill-box {
+      background: #f9f9f9;
+      padding: 12px;
+      text-align: center;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      transition: 0.3s;
+    }
+    .skill-box:hover {
+      background: #eaf4ff;
+      border-color: #e94560;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: #fafafa;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 15px;
+      transition: 0.3s;
+    }
+    .project-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      background: #e94560;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #c72c48;
+    }
+    footer {
+      background: #1a1a2e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://via.placeholder.com/120" alt="Profile Picture">
+    <h1>Sachin</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+
+    <!-- About -->
+    <div class="section" id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am Sachin, a passionate web developer skilled in HTML, CSS, JavaScript, and Python. I enjoy creating responsive, user-friendly websites and applications. My goal is to bring creative ideas to life using modern technologies.</p>
+    </div>
+
+    <!-- Education -->
+    <div class="section" id="education">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Bachelor of Computer Science</strong> - XYZ University (2022 - 2025)</li>
+        <li><strong>High School</strong> - ABC School (2020)</li>
+      </ul>
+    </div>
+
+    <!-- Skills -->
+    <div class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">HTML & CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">Python</div>
+        <div class="skill-box">React</div>
+        <div class="skill-box">C Programming</div>
+        <div class="skill-box">MySQL</div>
+        <div class="skill-box">Git & GitHub</div>
+        <div class="skill-box">Problem Solving</div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio showcasing my work and skills.</p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+        <div class="project-card">
+          <h3>Task Manager App</h3>
+          <p>A simple to-do list app built using JavaScript.</p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+        <div class="project-card">
+          <h3>Student Database System</h3>
+          <p>A Python + MySQL project to manage student records.</p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <div class="section" id="experience">
+      <h2>Experience</h2>
+      <ul>
+        <li><strong>Internship at ABC Tech</strong> (2024) - Worked on frontend development projects using HTML, CSS, and React.</li>
+        <li><strong>Freelancer</strong> (2023 - Present) - Built responsive websites for small businesses.</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:sachin@example.com">sachin@example.com</a></p>
+      <p>Phone: +91 9876543210</p>
+      <p>GitHub: <a href="https://github.com/" target="_blank">github.com/sachin</a></p>
+      <p>LinkedIn: <a href="#" target="_blank">linkedin.com/in/sachin</a></p>
+      <a href="mailto:sachin@example.com" class="btn">Hire Me</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sachin | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
